@@ -1,0 +1,15 @@
+name = "javad98-portfolio"
+main = "worker.js"
+compatibility_date = "2025-11-01"
+workers_dev = true
+
+# Serve the static site from ./public through the ASSETS binding.
+[assets]
+directory = "./public"
+binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
+
+# Custom domain is attached in the dashboard / API:
+#   javad98.ir  -> javad98-portfolio (production)
+#   www.javad98.ir -> same Worker, 301 to apex
