@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-accent="blue">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Javad — Portfolio</title>
+<meta name="description" content="Javad — full-stack developer. Portfolio, resume and selected works.">
+<meta property="og:title" content="Javad — Portfolio">
+<meta property="og:description" content="Portfolio, resume and selected works.">
+<meta name="theme-color" content="#0f1115">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234d7cff'/%3E%3Ctext x='32' y='43' font-family='Inter,Arial' font-size='30' font-weight='700' fill='white' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<a class="skip" href="#about">Skip to content</a>
+
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+
+<aside class="sidebar" id="sidebar" aria-label="Profile">
+  <div class="sidebar-inner">
+    <div class="avatar">
+      <svg viewBox="0 0 120 120" role="img" aria-label="Avatar">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="var(--accent)"/>
+            <stop offset="1" stop-color="var(--accent-2)"/>
+          </linearGradient>
+        </defs>
+        <circle cx="60" cy="60" r="60" fill="url(#g1)" opacity=".18"/>
+        <circle cx="60" cy="60" r="59" fill="none" stroke="url(#g1)" stroke-width="2" opacity=".7"/>
+        <text x="60" y="74" text-anchor="middle" font-size="38" font-weight="700" fill="url(#g1)">J</text>
+      </svg>
+    </div>
+
+    <h1 class="name">Javad</h1>
+    <p class="role" id="role" aria-live="polite">Full-stack Developer</p>
+
+    <nav class="menu" aria-label="Sections">
+      <a href="#about" data-nav="about" class="active"><i>01</i> About</a>
+      <a href="#resume" data-nav="resume"><i>02</i> Resume</a>
+      <a href="#works" data-nav="works"><i>03</i> Works</a>
+      <a href="#contact" data-nav="contact"><i>04</i> Contact</a>
+    </nav>
+
+    <div class="socials">
+      <a href="https://github.com/fastvpn98" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+      <a href="mailto:javad98pn@gmail.com" aria-label="Email">@</a>
+      <a href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram">TG</a>
+      <a href="https://x.com/" target="_blank" rel="noopener" aria-label="X">X</a>
+    </div>
+
+    <a class="btn btn-ghost cv" href="/assets/javad-cv.pdf" download>Download CV</a>
+
+    <p class="copyright">© <span id="year">2026</span> Javad</p>
+  </div>
+</aside>
+
+<main class="main">
+
+  <section id="about" class="section hero">
+    <p class="eyebrow">Hello, my name is</p>
+    <h2 class="display">I build fast, quiet<br>products for the web.</h2>
+    <p class="lede">Full-stack developer based in Tehran — Node, TypeScript and Cloudflare Workers on the server,
+      careful interfaces on the client. I like small systems that stay fast years after launch.</p>
+    <div class="cta">
+      <a class="btn" href="#works">See my works</a>
+      <a class="btn btn-ghost" href="#contact">Get in touch</a>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Details</h3>
+        <dl class="facts">
+          <div><dt>Name</dt><dd>Javad</dd></div>
+          <div><dt>Location</dt><dd>Tehran, Iran</dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:javad98pn@gmail.com">javad98pn@gmail.com</a></dd></div>
+          <div><dt>Status</dt><dd><span class="dot"></span> Available for work</dd></div>
+        </dl>
+      </div>
+      <div class="card">
+        <h3>Skills</h3>
+        <div class="skills">
+          <div class="skill"><span>TypeScript / Node</span><b style="--v:92%">92</b><i style="--v:92%"></i></div>
+          <div class="skill"><span>Cloudflare Workers</span><b style="--v:88%">88</b><i style="--v:88%"></i></div>
+          <div class="skill"><span>React / Next.js</span><b style="--v:85%">85</b><i style="--v:85%"></i></div>
+          <div class="skill"><span>UI & motion</span><b style="--v:78%">78</b><i style="--v:78%"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="resume" class="section">
+    <header class="sec-head">
+      <h2>Resume</h2>
+      <p>Twelve years of shipping, the short version.</p>
+    </header>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Experience</h3>
+        <ul class="timeline">
+          <li>
+            <time>2023 — now</time>
+            <h4>Senior Developer</h4>
+            <p class="org">Independent</p>
+            <p>Edge-first web apps on Workers and D1. Deploys, monitoring, and the boring parts done properly.</p>
+          </li>
+          <li>
+            <time>2020 — 2023</time>
+            <h4>Full-stack Developer</h4>
+            <p class="org">Product studio</p>
+            <p>Dashboards, payment flows and APIs in Node and TypeScript.</p>
+          </li>
+          <li>
+            <time>2018 — 2020</time>
+            <h4>Frontend Developer</h4>
+            <p class="org">Agency</p>
+            <p>Marketing sites and interactive pages, performance budget first.</p>
+          </li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Education</h3>
+        <ul class="timeline">
+          <li>
+            <time>2014 — 2018</time>
+            <h4>BSc, Computer Engineering</h4>
+            <p class="org">University</p>
+            <p>Software engineering, networks and databases.</p>
+          </li>
+        </ul>
+        <h3 class="mt">Languages</h3>
+        <div class="langs">
+          <span>Persian <b>native</b></span>
+          <span>English <b>professional</b></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="section">
+    <header class="sec-head">
+      <h2>Works</h2>
+      <p>Selected projects — placeholders until the case studies are written.</p>
+    </header>
+    <div class="works">
+      <article class="work"><div class="thumb t1"></div><div class="work-body"><h3>Edge Portfolio</h3><p>Workers · static assets</p></div></article>
+      <article class="work"><div class="thumb t2"></div><div class="work-body"><h3>Gallery & admin</h3><p>D1 · Worker API</p></div></article>
+      <article class="work"><div class="thumb t3"></div><div class="work-body"><h3>Telegram bot suite</h3><p>Node · queues</p></div></article>
+      <article class="work"><div class="thumb t4"></div><div class="work-body"><h3>Storefront</h3><p>Next.js · Stripe</p></div></article>
+      <article class="work"><div class="thumb t5"></div><div class="work-body"><h3>Status & uptime</h3><p>Cron · alerts</p></div></article>
+      <article class="work"><div class="thumb t6"></div><div class="work-body"><h3>Design system</h3><p>Tokens · components</p></div></article>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <header class="sec-head">
+      <h2>Contact</h2>
+      <p>Tell me what you are building.</p>
+    </header>
+    <div class="grid-2">
+      <form class="card form" id="contactForm" novalidate>
+        <label>Name<input name="name" required placeholder="Your name"></label>
+        <label>Email<input name="email" type="email" required placeholder="you@example.com"></label>
+        <label>Message<textarea name="message" rows="4" required placeholder="A few lines about the project"></textarea></label>
+        <button class="btn" type="submit">Send message</button>
+        <p class="form-note" id="formNote" role="status"></p>
+      </form>
+      <div class="card">
+        <h3>Elsewhere</h3>
+        <dl class="facts">
+          <div><dt>Email</dt><dd><a href="mailto:javad98pn@gmail.com">javad98pn@gmail.com</a></dd></div>
+          <div><dt>GitHub</dt><dd><a href="https://github.com/fastvpn98" target="_blank" rel="noopener">fastvpn98</a></dd></div>
+          <div><dt>Site</dt><dd>javad98.ir</dd></div>
+        </dl>
+        <p class="muted">The form opens your mail app with the message filled in — nothing is stored on the server.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span>© <span class="yr">2026</span> Javad</span>
+    <span>Built on Cloudflare Workers</span>
+  </footer>
+</main>
+
+<button class="gear" id="gear" aria-label="Change theme" aria-expanded="false">
+  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm0 6a2 2 0 1 1 0-4 2 2 0 0 1 0 4Zm7.4-1.6.9-.7a1 1 0 0 0 .2-1.3l-1-1.7a1 1 0 0 0-1.2-.4l-1.1.4a6.6 6.6 0 0 0-1.4-.8l-.2-1.2a1 1 0 0 0-1-.8h-2a1 1 0 0 0-1 .8l-.2 1.2c-.5.2-1 .5-1.4.8l-1.1-.4a1 1 0 0 0-1.2.4l-1 1.7a1 1 0 0 0 .2 1.3l.9.7a6.9 6.9 0 0 0 0 1.6l-.9.7a1 1 0 0 0-.2 1.3l1 1.7c.2.4.7.6 1.2.4l1.1-.4c.4.3.9.6 1.4.8l.2 1.2c.1.5.5.8 1 .8h2c.5 0 .9-.3 1-.8l.2-1.2c.5-.2 1-.5 1.4-.8l1.1.4c.5.2 1 0 1.2-.4l1-1.7a1 1 0 0 0-.2-1.3l-.9-.7c.1-.5.1-1.1 0-1.6Z"/></svg>
+</button>
+
+<div class="panel" id="themePanel" role="dialog" aria-labelledby="panelTitle" hidden>
+  <div class="panel-head">
+    <h3 id="panelTitle">Themes</h3>
+    <button class="panel-close" id="panelClose" aria-label="Close">×</button>
+  </div>
+  <p class="panel-label">Mode</p>
+  <div class="seg" role="group" aria-label="Mode">
+    <button data-mode="dark" class="on">Dark</button>
+    <button data-mode="light">Light</button>
+  </div>
+  <p class="panel-label">Accent</p>
+  <div class="swatches" role="group" aria-label="Accent colour">
+    <button data-accent="blue" style="--s:#4d7cff" class="on" aria-label="Blue"></button>
+    <button data-accent="teal" style="--s:#17c1b3" aria-label="Teal"></button>
+    <button data-accent="green" style="--s:#2ecc71" aria-label="Green"></button>
+    <button data-accent="purple" style="--s:#a86bff" aria-label="Purple"></button>
+    <button data-accent="orange" style="--s:#ff8a3d" aria-label="Orange"></button>
+    <button data-accent="red" style="--s:#ff5470" aria-label="Red"></button>
+    <button data-accent="pink" style="--s:#ff5fa2" aria-label="Pink"></button>
+    <button data-accent="yellow" style="--s:#f5c518" aria-label="Yellow"></button>
+  </div>
+  <p class="panel-hint">Dark and Light, each with 8 accents. Your choice is remembered on this device.</p>
+</div>
+
+<script src="/assets/app.js" defer></script>
+</body>
+</html>
