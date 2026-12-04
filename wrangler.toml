@@ -3,9 +3,9 @@ main = "worker.js"
 compatibility_date = "2025-11-01"
 workers_dev = true
 
-# Serve the static site from ./deepseek1107-ryancv/source/v1.1 through the ASSETS binding.
+# Serve the static site from ./v1 through the ASSETS binding.
 [assets]
-directory = "./deepseek1107-ryancv/source/v1.1"
+directory = "./v1"
 binding = "ASSETS"
 html_handling = "auto-trailing-slash"
 not_found_handling = "404-page"
