@@ -1,0 +1,14 @@
+# Worker: javad98-portfolio
+# Deploy:  npx wrangler deploy -c deepseek1107-ryancv/deploy/v1/wrangler.toml
+# Paths below are resolved relative to THIS file (Wrangler v3+).
+
+name = "javad98-portfolio"
+main = "worker.js"
+compatibility_date = "2025-11-01"
+workers_dev = true
+
+[assets]
+directory = "../../source/v1"
+binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
