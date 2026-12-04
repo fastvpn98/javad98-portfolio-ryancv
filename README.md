@@ -46,3 +46,9 @@ panel in `index.html`.
 - The contact form opens the visitor's mail app (`mailto:`) — nothing is stored server-side.
 - `javad98.ir` is served by this Worker. `kar.javad98.ir` is a separate project
   (`atolye`) and is not touched by this repo.
+
+## Archive
+
+The original (pre-refactor) site source is frozen at
+`دیپ سیک 1107 رایان سی وی/V1/` — `index.html`, `cv.html`, `assets/styles.css`, `assets/app.js`.
+`wrangler.toml` serves the site from that folder, so a deploy still reproduces the live site byte for byte.

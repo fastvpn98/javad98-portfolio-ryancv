@@ -5,7 +5,7 @@ workers_dev = true
 
 # Serve the static site from ./public through the ASSETS binding.
 [assets]
-directory = "./public"
+directory = "./دیپ سیک 1107 رایان سی وی/V1"
 binding = "ASSETS"
 html_handling = "auto-trailing-slash"
 not_found_handling = "404-page"
