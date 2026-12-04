@@ -1,5 +1,5 @@
 # Worker: deepseek-ryancv
-# Deploy:  npx wrangler deploy -c deepseek-ryancv/deploy/v1/wrangler.toml
+# Deploy:  npx wrangler deploy -c deepseek-ryancv/deploy/v1.1/wrangler.toml
 # Paths below are resolved relative to THIS file (Wrangler v3+).
 
 name = "deepseek-ryancv"
@@ -8,7 +8,7 @@ compatibility_date = "2025-11-01"
 workers_dev = true
 
 [assets]
-directory = "../../source/v1"
+directory = "../../source/v1.1"
 binding = "ASSETS"
 html_handling = "auto-trailing-slash"
 not_found_handling = "404-page"
